@@ -1,0 +1,24 @@
+project:
+  type: manuscript
+  output-dir: docs
+
+manuscript:
+  article: index.qmd
+
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    mainfont: "Karmina"
+    css: "/style.css"
+  # docx: default
+  # jats: default
+
+  # (other formats)
+  pdf: default
+
+execute:
+  freeze: true
+
+
+
