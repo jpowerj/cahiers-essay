@@ -10,6 +10,7 @@ bibliography: Cahiers_Post.bib
 csl: chicago-17-no-url.csl
 title-block-banner: "#E69F0095"
 title-block-banner-color: "black"
+css: "./style.css"
 ---
 
 > "I'll go against a tank with a shank for my dreams"

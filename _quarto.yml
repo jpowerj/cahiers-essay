@@ -10,7 +10,7 @@ format:
     toc: true
     toc-depth: 3
     mainfont: "Karmina"
-    css: "/style.css"
+    css: "./style.css"
   # docx: default
   # jats: default
 
